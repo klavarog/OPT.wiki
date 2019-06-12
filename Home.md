@@ -39,6 +39,7 @@ uses the frequency files for German that are shipping with the optimiser to crea
 
 ### 2.2 Использование файлов с частотной выборкой. 
 
+Программе можно задать дополнительные опции обработки текста. Используйте опцию `-2` 
 
 
 
