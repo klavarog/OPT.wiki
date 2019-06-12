@@ -1,6 +1,6 @@
 Вопросы к автору:
 
-1. 
+### 1. `-t`
 For the files with -t in their name, only digrams and trigrams are accounted for that are in the interior of words and that do not contain hyphenation points.
 
 `opt deutsch.txt deutsch-t.txt deutsch-t.txt gemischt.txt`
