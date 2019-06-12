@@ -1,4 +1,4 @@
-### 1. Что набирать: корпус и частота файлов.
+### 1. Что набирать: Corpus и частота файлов.
 
 Чтобы использовать компьютер для разработки хорошей раскладки клавиатуры, необходимо указать, что именно планируется печатать. 
 To this end, a corpusis used, that is, a collection of texts that are representative of those one wishes to type.
