@@ -39,9 +39,6 @@ uses the frequency files for German that are shipping with the optimiser to crea
 
 ### 2.2 Использование файлов с частотной выборкой. 
 
-To run the optimiser, it is provided with the name stem of the frequency files. To do so, use theoptions-2or-3. Using option-2, only letter and digram frequencies will be used. Using-3,additionally, trigram frequencies will be accounted for. For example
-
-
 Программе можно задать дополнительные опции обработки текста. Используйте префикс `-2` чтобы программы сгенерировала раскладку с учетом только частотности употребления оддельных символов и диграмм. Используйте префикс `-3` чтобы дополнительно учитывались частоты триграмм. Например:
 
 `opt -2 deutsch.txt` составит раскладку с использованием частотных выборок на основе файла `deutsch.txt` без учета триграмм. 
@@ -50,11 +47,13 @@ In case the frequency file for the letter frequencies (in the example above,deut
 
 В случае, если файла с частотной выборкой для отдельных символов (в примере выше, deutsch.txt.1) не существует, программа пытается открыть файл с именем заданного аргумента (то есть deutsch.txt). Если это удается, этот файл рассматривается как корпус. Это позволяет пропустить промежуточный этап использования частотных файлов, однако чтение корпуса занимает больше времени. При запуске программы Вы можете указать префиксы `-2` или `-3` несколько раз. По умолчанию все файлы частотной выборки имеют одинаковый вес независимо от размера корпуса, использованного для их создания. Используя опцию -G (по умолчанию значение 1), вы можете изменить вес частотных файлов. Например: 
 
-`opt -2 deutsch.txt -G 3 -2 englisch.tx`
+`opt -2 deutsch.txt -G 3 -2 englisch.txt`
 
-runs an optimisation for which English enters with three times the weight of German.Specifying different frequency files separately by using multiple-2or-3options takes somewhathigher computational effort than using a single summed corpus. On the other hand, the advantageof doing so is that the optimum layout determined this way (assuming that it is found at all) isa Pareto optimum with respect to the individual corpora. That is, it is not possible to furthe
+при вводе этой команды удельный вес частотной выборки из english.txt в три раза превысит таковую из deutch.txt при составлении раскладки. Задание различных или даже разноязычных частотных файлов отдельно с помощью применения специальных префиксов требует несколько больших вычислительных усилий, чем использование одного суммированного корпуса. С другой стороны, преимущество этого подхода заключается в том, что оптимальная компоновка, определенная таким образом (при условии, что она вообще найдена), является оптимальной по Парето по отношению к отдельным корпусам. То есть дальше невозможно улучшить макет для любого из корпусов, не ухудшая его для другого. Использование для анализа одного суммированного корпуса не даст данного преимущества.
 
-  
+
+
+
 
 
 
