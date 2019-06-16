@@ -88,7 +88,7 @@ kxsyky - клавишная триграмма.
 
 
 
-![](/img/decof2n3gramms.jpg)
+![](https://imgur.com/Eq8oUE9)
 
 
 
