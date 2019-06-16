@@ -85,7 +85,10 @@ sxkx и syky считаются отдельными клавишами,
 kxky и kxsy - это обычные клавишные биграммы. 
 sxkxky и sxkxsy - это биграммы с зажатым Shift.
 kxsyky - клавишная триграмма.
-![](/img/dec_of_di_&_trigrams.jpg)
+
+
+
+![](/img/decof2n3gramms.jpg)
 
 
 
