@@ -115,28 +115,26 @@ Efforts триграмм. Последовательность из трех н�
 
 Таблица 2: разложение триграмм на клавишные триграммы. 
 
+**kx - это клавиша x; sx - это shift; ky, sy, kz и sz аналогично.** 
+Только для частот kxkykz и kxkysz нам нужны частоты триграмм.
+Для других ключевых триграмм и сдвиговых диграмм 
+частоты диграмм достаточны.
+
 ---------------------------------------------------------------------------------------------------------------------
 
-|триграммы|----|клавиши|------------------|клавишные триграммы||| **kx - это клавиша x; sx - это shift; ky, sy, kz и sz аналогично.** 
+|триграммы|----|клавиши|------------------|клавишные триграммы||| kx - это клавиша x; sx - это shift; 
 
+|xyz|--------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|--------------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|---------------------||| ky, sy, kz и sz аналогично.
 
-|xyz|--------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|--------------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|---------------------||| Только для частот kxkykz и kxkysz нам нужны частоты триграмм.
+|Xyz|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|------------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>, k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|--------------||| Только для частот kxkykz и kxkysz
 
+|xYz|--------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|------------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|-------------||| нам нужны частоты триграмм.
 
-|Xyz|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|------------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>, k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|--------------||| Для других ключевых триграмм и сдвиговых диграмм
+|XYz|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|----------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>, k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|-------||| Для других ключевых триграмм
 
+|xyZ|--------------|k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|------------------|k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|--------------||| и сдвиговых диграмм 
 
-|xYz|--------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|------------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|-------------||| частоты диграмм достаточны.
-
-
-|XYz|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|----------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>, k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|-------|||
-
-
-|xyZ|--------------|k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|------------------|k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|--------------|||
-
-
-|XyZ|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|----------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>, k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|-------|||
-
+|XyZ|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|----------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>, k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|-------||| частоты диграмм достаточны.
  |xYZ|--------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|----------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|-------|||
 
 |XYZ|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>, k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|||
