@@ -132,7 +132,7 @@ Efforts триграмм. Последовательность из трех н�
 
 |XYz|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>, k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>||| Для других ключевых триграмм
 
-|xyZ|--------------|k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|-------------|k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>||| и сдвиговых диграмм 
+|xyZ|--------------|k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|---------------------|k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>||| и сдвиговых диграмм 
 
 |XyZ|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>, k<sub>x</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>||| частоты диграмм достаточны.
  |xYZ|--------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|----------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|-------|||
