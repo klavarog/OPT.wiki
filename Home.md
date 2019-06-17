@@ -90,6 +90,7 @@ uses the frequency files for German that are shipping with the optimiser to crea
 |xY|--------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>|---------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>, k<sub>x</sub>s<sub>y</sub>|------------||| **k<sub>x</sub>k<sub>y</sub> и k<sub>x</sub>s<sub>y</sub> - это обычные биграммы.**   
 
 |XY|-------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>|--------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>, k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>x</sub>k<sub>x</sub>, k<sub>x</sub>s<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>||| **s<sub>x</sub>k<sub>x</sub>k<sub>y</sub> и s<sub>x</sub>k<sub>x</sub>s<sub>y</sub> - это биграммы с зажатым Shift.** 
+
 ----------------------------------------------------------------||| **k<sub>x</sub>s<sub>y</sub>k<sub>y</sub> триграмма.**
 
 ---------------------------------------------------------------------------------------------------------------------
