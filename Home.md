@@ -83,7 +83,7 @@ uses the frequency files for German that are shipping with the optimiser to crea
 
 |диграммы|----|клавиши|-----|сочетания_ди_и_триграмм||| **k<sub>x</sub> - это клавиша x; s<sub>x</sub> - это Shift; k<sub>y</sub> и s<sub>y</sub> аналогично.**
 
-|xy|--------------|k<sub>x</sub>k<sub>y</sub>|---|k<sub>x</sub>k<sub>y</sub>|-------------------------||| **s<sub>x</sub>k<sub>x</sub> и s<sub>y</sub>k<sub>y</sub> считаются отдельными клавишами,** 
+|xy|----------------------|k<sub>x</sub>k<sub>y</sub>|---|k<sub>x</sub>k<sub>y</sub>|-------------------------||| **s<sub>x</sub>k<sub>x</sub> и s<sub>y</sub>k<sub>y</sub> считаются отдельными клавишами,** 
 
 |Xy|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>|---------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>, k<sub>x</sub>k<sub>y</sub>, s<sub>x</sub>k<sub>x</sub>|------------||| **так как они соответствуют заглавным буквам.** 
 
