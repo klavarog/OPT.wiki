@@ -124,11 +124,11 @@ Efforts триграмм. Последовательность из трех н�
 
 |триграммы|----|клавиши|------------------|клавишные триграммы||| kx - это клавиша x; sx - shift; 
 
-|xyz|--------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|--------------------------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>||| ky, sy, kz и sz аналогично.
+|xyz|--------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|--------------------------------------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>||| ky, sy, kz и sz аналогично.
 
-|Xyz|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|-----------------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>, k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>||| Только для частот kxkykz и kxkysz
+|Xyz|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|---------------------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>, k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>||| Только для частот kxkykz и kxkysz
 
-|xYz|--------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|----------------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>||| нам нужны частоты триграмм.
+|xYz|--------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|------------------------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>||| нам нужны частоты триграмм.
 
 |XYz|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>, k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>k<sub>z</sub>||| Для других клавиатурных триграмм
 
