@@ -134,6 +134,7 @@ Efforts триграмм. Последовательность из трех н�
  |xYZ|--------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|----------------|k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|-------|||
 
 |XYZ|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|--------------|s<sub>x</sub>k<sub>x</sub>s<sub>y</sub>, k<sub>x</sub>s<sub>y</sub>k<sub>y</sub>, s<sub>y</sub>k<sub>y</sub>s<sub>z</sub>, k<sub>y</sub>s<sub>z</sub>k<sub>z</sub>|||
+
 ---------------------------------------------------------------------------------------------------------------------
 
  
