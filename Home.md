@@ -124,7 +124,7 @@ Efforts триграмм. Последовательность из трех н�
 
 |триграммы|----|клавиши|------------------|клавишные триграммы||| kx - это клавиша x; sx - это shift; 
 
-|xyz|--------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|--------------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|---------------------||| ky, sy, kz и sz аналогично.
+|xyz|--------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|------------|k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|---------------------||| ky, sy, kz и sz аналогично.
 
 |Xyz|--------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|------------------|s<sub>x</sub>k<sub>x</sub>k<sub>y</sub>, k<sub>x</sub>k<sub>y</sub>k<sub>z</sub>|--------------||| Только для частот kxkykz и kxkysz
 
