@@ -7,7 +7,7 @@ For the files with -t in their name, only digrams and trigrams are accounted for
 
 uses the frequency files for German that are shipping with the optimiser to create new frequency files in which digrams and trigrams at word boundaries or containing hyphenation points are only accounted with one third of their weight.
 
-### 1 Подготовка: компиляция программы.
+### 1. Подготовка: компиляция программы.
 
 Прежде чем вы сможете использовать программу, вы должны скомпилировать ее. Компиляция преобразует код, читаемый человеком, в формат, который непосредственно исполняется компьютером. Для компиляции вам нужен компилятор `C++`, например бесплатный компилятор [`GNU C++` (версия 4.8.1 или новее)](https://gcc.gnu.org/). Пример команды компиляции со стандартной конфигурацией:
 
